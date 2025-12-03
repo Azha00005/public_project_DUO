@@ -1,0 +1,54 @@
+# Игнорируем все .env файлы, где бы они ни были
+**/.env
+
+venv/
+
+# Игнорируем кэш Python
+**/__pycache__/
+
+# Игнорируем SQLite базы данных (если появятся)
+*.db
+*.sqlite3
+
+# Игнорируем отчеты о тестах
+.pytest_cache/
+.coverage
+
+# --- Node.js / Vite (Frontend) ---
+# Игнорируем папку с модулями
+**/node_modules/
+
+# Игнорируем папку сборки
+**/dist/
+**/dist-ssr/
+
+# Игнорируем логи
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Игнорируем локальные файлы окружения
+*.local
+
+# --- Настройки IDE (Редактора кода) ---
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Системный мусор (macOS / Windows) ---
+.DS_Store
+Thumbs.db
